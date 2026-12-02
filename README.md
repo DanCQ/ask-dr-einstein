@@ -2,7 +2,7 @@
 
 An animated, talking Albert Einstein you can ask questions in the browser. He answers with captions and a recorded older-male voice with a German accent.
 
-**Live site:** https://ask-dr-einstein.surge.sh/
+**Live site:** https://dancq.github.io/ask-dr-einstein/
 
 ## Run locally
 
